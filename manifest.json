@@ -1,0 +1,15 @@
+{
+  "name": "Sokak Lezzeti",
+  "short_name": "Sokak Lezzeti",
+  "description": "Sokakta dükkan işlet, döner ve şiş sat, dükkanını büyüt.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1b1530",
+  "theme_color": "#1b1530",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
